@@ -1,0 +1,30 @@
+{
+  "greeting": "Hey there, I'm",
+  "name": "Sungyub",
+  "build": ["payment systems", "file services", "distributed storage"],
+  "about": {
+    "title": "About me",
+    "rows": [
+      ["role", "software development engineer"],
+      ["now", "agentic engineering @42Tape"],
+      ["coding since", "2014"],
+      ["mostly", "TypeScript, Go, Python"],
+      ["driving", "Hyundai IONIQ 5 N 2025"]
+    ]
+  },
+  "hiddenLanguages": ["HTML", "CSS", "Stylus", "Slice"],
+  "companies": [
+    { "id": "42tape", "name": "42Tape", "role": "Software development engineer", "period": "2025–now", "url": "https://www.42tape.com",
+      "text": ["Cloud file service. I built its billing, MPC sign-in", "and resumable transfers for large files."],
+      "tags": ["TypeScript", "Fastify", "PostgreSQL", "RabbitMQ"] },
+    { "id": "parameta", "name": "Parameta", "role": "Backend engineer", "period": "2022–2025", "url": "https://www.parametacorp.com",
+      "text": ["Built a blockchain file system, the Perme backend", "and services for decentralized IDs and wallets."],
+      "tags": ["Python", "FastAPI", "Go", "IPFS", "PostgreSQL"] },
+    { "id": "nuriflex", "name": "NuriFlex", "role": "Backend engineer", "period": "2019–2021", "url": "https://www.nuriflex.co.kr",
+      "text": ["Smart contracts for health coverage in Cameroon,", "and batching that raised performance by 308%."],
+      "tags": ["Go", "Hyperledger Fabric", "Kafka", "gRPC"] },
+    { "id": "nkia", "name": "NKIA", "role": "Full-stack engineer", "period": "2014–2018", "url": "https://www.nkia.co.kr",
+      "text": ["Built web performance monitoring and its charts,", "delivered to 8 companies."],
+      "tags": ["Node.js", "MongoDB", "Java", "Elasticsearch"] }
+  ]
+}
