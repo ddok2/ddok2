@@ -39,3 +39,10 @@ test('every company card links to its homepage', async () => {
   const readme = await readFile(new URL('README.md', root), 'utf8')
   for (const { id, url } of profile.companies) assert.match(readme, new RegExp(`<a href="${url}"><picture><source[^>]*cards/${id}-dark`))
 })
+
+test('no srcset has a comma, because GitHub cuts the address there', async () => {
+  const readme = await readFile(new URL('README.md', root), 'utf8')
+  const sources = [...readme.matchAll(/srcset="([^"]*)"/g)].map(([, address]) => address)
+  assert.ok(sources.length > 0)
+  assert.deepEqual(sources.filter((address) => address.includes(',')), [])
+})
